@@ -33,6 +33,12 @@ nav {
 }
 
 #sub {
-    font size: 24px;
+    font-size: 24px;
     text-align: center;
+}
+
+.capitulo {
+    display: flex;
+    margin: auto;
+    padding: 30px;
 }
