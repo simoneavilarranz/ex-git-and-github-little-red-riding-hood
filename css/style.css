@@ -17,6 +17,9 @@ h1 {
 
 nav {
     background-color: #b31b1b;
+    margin: 0px;
+    padding-top: 20px;
+    padding-bottom: 20px;
 }
 
 .personaje {
