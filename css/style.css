@@ -6,3 +6,10 @@
     background-color: #b31b1b;
     margin: auto;
 }
+
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2%;
+    color: #1b3022;
+}
