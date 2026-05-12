@@ -39,10 +39,15 @@ nav {
     text-align: center;
 }
 
+#capitulos {
+    background-color: #f4efe1;
+    margin: auto;
+}
+
 .capitulo {
     display: flex;
     margin: auto;
-    padding: 30px 150px 30px 150px;
+    padding: 30px 200px 0px 200px;
 }
 
 p {
