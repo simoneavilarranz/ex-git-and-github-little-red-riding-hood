@@ -2,11 +2,14 @@
 
 ## Descripción
 
-El objetivo de este ejercicio es practicar **cuándo y por qué** se realizan los commits, aplicando buenas prácticas de control de versiones. Deberás contar una historia clásica mediante código, prestando especial atención al historial (Git Graph) de tu repositorio.
+El objetivo de este ejercicio consistía en practica el uso de commits a través de la creación de una página web a través de la cual contar la historia de Caperucita Roja, realizada con HTML y CSS.
 
-## Instrucciones
+## Planificación
 
-1. Crea un repositorio en GitHub llamado `ex-git-little-red-riding-hood` (o `ex-git-three-little-pigs` si prefieres esa historia. También puedes elegir otro cuento según tu preferencia).
+1. Sketch y assets iniciales obtenidos mendiante Stitch y boceto del Wireframe con sus diferentes partes detalladas
+(stich.png)
+(stitchassets.jpg)
+(wireframe.jpg)
 2. **Planificación**: Utiliza Stitch (o herramienta similar) para prototipar tu historia. Antes de programar, analiza y planifica qué commits vas a realizar. Explica en el Readme tu analizis y tu planificación.
 3. **Desarrollo**:
    - Cuenta la historia de Caperucita Roja mediante **HTML**. (División clara entre momento claves o capítulos)
