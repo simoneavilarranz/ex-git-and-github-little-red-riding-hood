@@ -6,44 +6,19 @@ El objetivo de este ejercicio consistía en practica el uso de commits a través
 
 ## Planificación
 
-1. Sketch y assets iniciales obtenidos mendiante Stitch y boceto del Wireframe con sus diferentes partes detalladas
-(stich.png)
-(stitchassets.jpg)
-(wireframe.jpg)
-2. **Planificación**: Utiliza Stitch (o herramienta similar) para prototipar tu historia. Antes de programar, analiza y planifica qué commits vas a realizar. Explica en el Readme tu analizis y tu planificación.
-3. **Desarrollo**:
-   - Cuenta la historia de Caperucita Roja mediante **HTML**. (División clara entre momento claves o capítulos)
-   - Añade estilos y diseño con **CSS**.
-   - Enriquece la historia con imágenes.
-4. **Control de Versiones**: Realiza los commits pertinentes y súbelos al repositorio. **Importante**: El *cuándo* se hace el commit es clave.
-5. **Despliegue**: Activa **GitHub Pages** para visualizar el resultado.
+<img src="./docs/stitch.png" alt="">
+<img src="./docs/stitchassets.jpg" alt="">
+<img src="./docs/wireframe.jpg" alt="">
 
-## Buenas Prácticas para Commits
+1. Sketch y assets iniciales obtenidos mendiante Stitch y boceto del Wireframe con sus diferentes partes detalladas.
+2. La división del wireframe en partes permite definir los componentes del html y css y, por tanto, se definen los commits a realizar conforme se avanza en el trabajo:
+Ej:
+   - Nav ("feat: nav creada", "style: flexbox añadido")
+      - Elementos nav/h1 ("feat: elementos nav añadidos y enlazados a partes" "style: cambiado estilo a")
+3. Se definen también aspectos de la hoja de estilos para optimizar el código tales como id y class, tratando de mantener el menor número posible y aprovechando las class cuando sea posible.
+Ej: Los h1 en secciones Inicio, Personajes y Capítulos utilizarían el mismo class; Se crea un class para los div de Capítulos.
+4. Búsqueda de ilustraciones y texto a través de diferentes ejemplos, finalmente obtenidas de https://4mykidz.com/wp-content/uploads/2018/02/Little_Red_Riding_Hood.pdf y editadas con GIMP para uso.
 
-Para superar este ejercicio con éxito, aplica estas reglas en tu flujo de trabajo:
+## Resultado final
 
-- **Atomicidad**: Cada commit debe resolver una única tarea lógica (ej: "Crear estructura HTML básica", "Añadir estilos al header"). No mezcles cambios de diferentes contextos en un solo commit.
-- **Mensajes Descriptivos**: El mensaje debe explicar *qué* hace el commit y el *por qué* de los cambios, en lugar del *cómo*. Usa imperativo (ej: `feat: add navigation bar` o `style: change background color`).
-- **Frecuencia**: Haz commit a menudo. No esperes a terminar todo el proyecto. Si algo funciona, haz commit.
-- **Convenciones**: Usar *Conventional Commits* (prefijos como `feat:`, `fix:`, `docs:`, `style:`) para mantener el historial ordenado. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary)
-
-## Requisitos Técnicos
-
-- Uso de HTML5 y CSS3.
-- Despliegue funcional en GitHub Pages.
-
-## Entregables
-
-- Enlace al repositorio de GitHub.
-- Enlace a la página desplegada en GitHub Pages.
-- Una captura de pantalla del resultado final (visible en el `README.md` del repositorio).
-
----
-
-
-|   Nivel                            | Descripción del desempeño                                                                                      | Puntuación |
-|------------------------------------|----------------------------------------------------------------------------------------------------------------|------------|
-| Ejercicio no entregado | No se entrega repositorio, no hay código, o no existe ninguna contribución real en el historial de commits.                |	0 pts      |
-| Ejercicio no cumple con un mínimo. | El repositorio existe pero no cumple los requisitos mínimos: historia incompleta, HTML o CSS insuficientes, commits escasos o mal estructurados, README pobre o inexistente, sin despliegue en GitHub Pages. | 40 pts |
-| Ejercicio cumple con un mínimo pero falla en ciertos aspectos | La historia está contada en HTML, hay estilos CSS básicos, imágenes añadidas, commits realizados con cierta lógica, README funcional, y GitHub Pages activado. Sin embargo, faltan buenas prácticas claras, planificación insuficiente o commits poco atómicos. | 70 pts |
-| Ejercicio  completo y con todos los requisitos implementados | Historia completa en HTML con capítulos claros, CSS trabajado, imágenes integradas, planificación explicada en el README, commits atómicos y bien descritos siguiendo Conventional Commits, historial limpio, despliegue en GitHub Pages funcional, y README bien redactado con captura final. | 100 pts |
+<img src="./docs/capturapantalla.png" alt="">
